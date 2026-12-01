@@ -35,9 +35,9 @@
   "devDependencies": {
     "@commitlint/cli": "^21.2.1",
     "@commitlint/config-conventional": "^21.2.0",
-    "concurrently": "^10.0.7",
+    "concurrently": "^10.0.4",
     "eslint": "^10.8.0",
-    "eslint-plugin-boundaries": "^7.4.5",
+    "eslint-plugin-boundaries": "^7.1.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.3.0",
     "prettier": "^3.0.0",
@@ -46,6 +46,12 @@
   "dependencies": {
     "@nestjs/axios": "^4.0.1",
     "@nestjs/config": "^4.0.4",
-    "@nestjs/platform-express": "^11.2.12"
+    "@nestjs/platform-express": "^11.1.28"
+  },
+  "overrides": {
+    "effect": "^3.22.1",
+    "glob": "^14.0.6",
+    "minimatch": "^11.0.8",
+    "uuid": "^11.1.1"
   }
 }
