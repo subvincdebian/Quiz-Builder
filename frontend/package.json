@@ -34,7 +34,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@axe-core/react": "^4.12.1",
+    "@axe-core/react": "^4.14.1",
     "@chromatic-com/storybook": "latest",
     "@playwright/test": "^1.62.1",
     "@storybook/addon-a11y": "^10.5.7",
