@@ -61,7 +61,7 @@
     "eslint-plugin-storybook": "^10.5.7",
     "jsdom": "^30.0.1",
     "msw": "^2.15.0",
-    "oxlint": "^1.75.0",
+    "oxlint": "^1.96.0",
     "playwright": "latest",
     "postcss": "^8.5.26",
     "rollup-plugin-visualizer": "^7.0.1",
